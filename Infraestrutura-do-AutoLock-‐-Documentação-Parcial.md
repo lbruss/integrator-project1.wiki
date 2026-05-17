@@ -77,7 +77,7 @@ Posteriormente, esta máquina será utilizada para:
 
 O roteador D-Link Dual Band selecionado para o projeto apresentou funcionamento adequado durante os testes iniciais.
 
-O equipamento já foi configurado para utilização futura como Access Point da infraestrutura.
+O equipamento já foi configurado para espalhar internet para os equipamentos por enquanto, mas sem o Access Point.
 
 ---
 
