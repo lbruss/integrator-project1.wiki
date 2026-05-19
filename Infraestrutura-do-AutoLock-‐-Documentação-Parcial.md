@@ -16,7 +16,7 @@ Como se trata de um ambiente montado com equipamentos disponíveis em laboratór
 
 Durante o início do projeto, houve dificuldade para localizar equipamentos em condições adequadas de funcionamento.
 
-### Notebooks
+**Notebooks**
 
 Inicialmente foram selecionados dois notebooks para utilização no projeto.
 
