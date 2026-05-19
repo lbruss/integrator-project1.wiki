@@ -56,7 +56,7 @@ Após a substituição, a instalação foi concluída com sucesso em ambos os no
 
 ---
 
-## 4.4 Recriação da mídia de instalação do Windows Server
+**4.4 Recriação da mídia de instalação do Windows Server**
 
 A mídia de instalação preparada anteriormente apresentou falha durante o processo de utilização.
 
