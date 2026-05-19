@@ -52,10 +52,6 @@ Após a substituição, a instalação foi concluída com sucesso em ambos os no
 
 ---
 
-**Aqui é recomendado colocar a imagem5 (instalação dos softwares nos notebooks).**
-
----
-
 **4.4 Recriação da mídia de instalação do Windows Server**
 
 A mídia de instalação preparada anteriormente apresentou falha durante o processo de utilização.
@@ -71,10 +67,6 @@ Sistema operacional preparado:
 - **Windows Server 2025**
 
 A nova mídia foi criada com sucesso, deixando o ambiente pronto para instalação futura.
-
----
-
-**Aqui é recomendado colocar a imagem6 (pendrive sendo recriado com Rufus).**
 
 ---
 
@@ -114,10 +106,6 @@ Resultado obtido:
 - distribuição de rede funcionando  
 - acesso à internet sendo transmitido corretamente  
 - firewall operacional  
-
----
-
-**Aqui é recomendado colocar a imagem7 (configuração do Linux Firewall / terminal com nftables ou DNSMasq).**
 
 ---
 
