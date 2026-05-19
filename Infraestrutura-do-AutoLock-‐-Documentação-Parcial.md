@@ -34,7 +34,7 @@ Como os notebooks foram encontrados apenas no final do período, não houve temp
 
 ---
 
-### Servidor Linux Firewall
+**Servidor Linux Firewall**
 
 O equipamento destinado ao servidor Linux responsável pelo firewall também apresentou dificuldades na seleção.
 
@@ -50,7 +50,7 @@ Porém, como a seleção ocorreu apenas no final do dia, não houve tempo para i
 
 ---
 
-### Servidor Windows Server
+**Servidor Windows Server**
 
 O equipamento destinado ao servidor Windows foi encontrado em funcionamento adequado.
 
@@ -67,7 +67,7 @@ Com isso, o ambiente ficou preparado para instalação no próximo dia.
 
 ---
 
-### Servidor Linux MySQL / Tomcat
+**Servidor Linux MySQL / Tomcat**
 
 O computador destinado ao servidor de aplicação e banco de dados apresentou funcionamento adequado.
 
@@ -89,7 +89,7 @@ ficaram programados para etapas posteriores.
 
 ---
 
-### Roteador / Access Point
+**Roteador / Access Point**
 
 O roteador selecionado para o projeto foi testado com sucesso.
 
