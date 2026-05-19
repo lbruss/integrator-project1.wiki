@@ -1,6 +1,4 @@
-# Infraestrutura AutoLock - Documentação Parcial
-
-## DIA 1 - Data: 15/05/2026
+# DIA 1 - Data: 15/05/2026
 
 # 1. Atividades realizadas
 
