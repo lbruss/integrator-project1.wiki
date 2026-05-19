@@ -1,159 +1,185 @@
-# Dia 1 — 15/05/2026
+# Infraestrutura AutoLock - Documentação Parcial
 
-## Separação e Organização dos Equipamentos
+## DIA 1 - Data: 15/05/2026
 
-No primeiro dia do projeto foi iniciada a separação dos equipamentos que seriam utilizados na infraestrutura do sistema AutoLock.
+# 1. Atividades realizadas
 
-A principal atividade do dia foi localizar máquinas funcionais para cada etapa da infraestrutura, além da organização inicial dos dispositivos de rede e preparação dos sistemas operacionais que serão utilizados no ambiente.
+**1.1 Objetivo do dia**
 
-Devido à limitação de equipamentos disponíveis, parte do tempo foi utilizada para testes de hardware e substituição de máquinas que apresentavam falhas de funcionamento.
+O objetivo do primeiro dia foi iniciar a separação, identificação e preparação dos equipamentos físicos (hardware) que seriam utilizados na infraestrutura do projeto AutoLock.
 
----
-
-## Notebooks dos Clientes
-
-Inicialmente foram separados dois notebooks para serem utilizados como máquinas clientes da rede.
-
-Durante os testes foi identificado que os primeiros notebooks selecionados apresentavam problemas de funcionamento, sendo necessário realizar diversas trocas até encontrar equipamentos operacionais.
-
-Após algumas substituições, foram encontrados dois notebooks funcionais contendo o sistema operacional Windows 10 já instalado.
-
-Apesar do desempenho limitado dos equipamentos, ambos ficaram aptos para utilização no projeto.
-
-Os notebooks foram encontrados apenas no final do período, o que limitou o avanço das configurações neste primeiro dia.
+Como se trata de um ambiente montado com equipamentos disponíveis em laboratório, parte significativa do tempo foi destinada à seleção de máquinas funcionais e preparação inicial dos dispositivos.
 
 ---
 
-## Criação do Pen-drive Bootável
+**1.2 Seleção dos equipamentos**
 
-Com um dos notebooks já funcionando, foi possível realizar a criação do pen-drive bootável utilizando o software Ventoy.
+Durante o início do projeto, houve dificuldade para localizar equipamentos em condições adequadas de funcionamento.
 
-O pen-drive foi preparado contendo a imagem ISO do Windows Server 2025, que será utilizada posteriormente na instalação do servidor Windows do projeto.
+### Notebooks
 
----
+Inicialmente foram selecionados dois notebooks para utilização no projeto.
 
-## Máquina do Linux Firewall
+Entretanto:
 
-A separação da máquina destinada ao servidor Linux Firewall apresentou dificuldades devido à grande quantidade de equipamentos indisponíveis ou com defeito.
+- os primeiros equipamentos testados apresentaram falhas;
+- outros notebooks precisaram ser testados;
+- diversos equipamentos apresentavam lentidão excessiva ou não inicializavam corretamente.
 
-Diversas máquinas foram testadas até que fosse encontrado um computador funcional capaz de atender às necessidades do projeto.
+Após múltiplas tentativas, foram finalmente encontrados **dois notebooks funcionais**, ambos com **Windows 10 já instalado**.
 
-O equipamento foi localizado apenas no final do dia, impossibilitando a instalação imediata do Debian Linux.
+Mesmo funcionando, os equipamentos apresentavam desempenho limitado, porém suficiente para a finalidade do projeto.
 
-Este computador será responsável pelo firewall da infraestrutura e utilizará duas placas de rede:
-
-- uma interface para conexão com a internet
-- uma interface para comunicação com a rede interna
-
----
-
-## Máquina do Windows Server
-
-A máquina destinada ao Windows Server foi encontrada em funcionamento e pronta para utilização.
-
-Entretanto, a instalação do sistema operacional não pôde ser realizada imediatamente, pois ainda não havia um pen-drive bootável disponível no início do período.
-
-Somente após a preparação do pen-drive com Windows Server 2025 foi possível deixar o ambiente pronto para as próximas etapas de instalação.
+Como os notebooks foram encontrados apenas no final do período, não houve tempo hábil para configurações adicionais.
 
 ---
 
-## Servidor Linux — MySQL e Tomcat
+### Servidor Linux Firewall
 
-O computador destinado ao servidor Linux da aplicação apresentou bom funcionamento durante os testes realizados.
+O equipamento destinado ao servidor Linux responsável pelo firewall também apresentou dificuldades na seleção.
 
-Neste equipamento foi realizada a instalação inicial do Debian Linux.
+Problemas encontrados:
 
-Devido ao tempo reduzido disponível no final do período, apenas a instalação do sistema operacional foi concluída neste primeiro dia.
+- máquinas sem funcionamento adequado;
+- falhas de inicialização;
+- equipamentos indisponíveis ou inadequados para uso.
 
-Posteriormente, esta máquina será utilizada para:
+Após diversos testes, foi encontrado um computador compatível com a necessidade do projeto.
 
-- hospedagem da aplicação AutoLock
-- servidor Apache Tomcat
-- banco de dados MySQL
-
----
-
-## Configuração do Roteador
-
-O roteador D-Link Dual Band selecionado para o projeto apresentou funcionamento adequado durante os testes iniciais.
-
-O equipamento já foi configurado para espalhar internet para os equipamentos por enquanto, mas sem o Access Point.
+Porém, como a seleção ocorreu apenas no final do dia, não houve tempo para instalação do sistema operacional Debian Linux.
 
 ---
 
-## Identificação dos Equipamentos
+### Servidor Windows Server
 
-Para melhorar a organização da infraestrutura e facilitar a identificação dos dispositivos durante o desenvolvimento do projeto, foram adicionadas etiquetas de identificação nos equipamentos.
+O equipamento destinado ao servidor Windows foi encontrado em funcionamento adequado.
 
-As etiquetas foram aplicadas em:
+Entretanto, a instalação do sistema operacional não pôde ser iniciada imediatamente devido à ausência de mídia bootável.
+
+O processo dependia da disponibilidade de um notebook funcional para criação do pendrive de instalação.
+
+Após a disponibilidade dos notebooks, foi criado:
+
+- pendrive bootável utilizando **Ventoy**
+- imagem ISO do **Windows Server 2025**
+
+Com isso, o ambiente ficou preparado para instalação no próximo dia.
+
+---
+
+### Servidor Linux MySQL / Tomcat
+
+O computador destinado ao servidor de aplicação e banco de dados apresentou funcionamento adequado.
+
+Nesse equipamento foi realizada:
+
+- instalação inicial do **Debian Linux**
+
+Devido ao tempo reduzido, nenhuma configuração adicional foi executada neste primeiro dia.
+
+Serviços como:
+
+- MySQL
+- Tomcat
+- rede
+- segurança
+- conectividade
+
+ficaram programados para etapas posteriores.
+
+---
+
+### Roteador / Access Point
+
+O roteador selecionado para o projeto foi testado com sucesso.
+
+O equipamento apresentou funcionamento normal e sua configuração inicial já foi realizada.
+
+Esse dispositivo será utilizado posteriormente como **Access Point da infraestrutura interna**.
+
+Equipamento:
+
+- **Roteador D-Link Dual Band**
+
+---
+
+**1.3 Identificação física dos equipamentos**
+
+Para facilitar a organização e evitar erros durante a montagem da infraestrutura, todos os equipamentos receberam identificação física.
+
+Foram aplicadas etiquetas/fita identificadora em:
 
 - computadores
 - notebooks
+- roteador
 - cabos de rede
-- equipamentos da infraestrutura
 
-Essa organização facilitará a manutenção e identificação física dos dispositivos durante a montagem do ambiente.
+Esse procedimento facilita:
 
----
-
-## Equipamentos Utilizados no Projeto
-
-Até o momento, os equipamentos separados para utilização na infraestrutura são:
-
-| Equipamento | Quantidade |
-|---|---|
-| Computadores | 3 |
-| Notebooks | 2 |
-| Monitores | 2 |
-| Roteador D-Link Dual Band | 1 |
-| Cabos de Rede | 6 |
+- rastreabilidade dos dispositivos
+- organização física
+- identificação rápida durante troubleshooting
+- redução de erros de conexão
 
 ---
 
-## Estrutura Inicial Planejada
+# 2. Inventário inicial da infraestrutura
 
-A infraestrutura inicial do projeto será composta por:
+Com base na seleção realizada no primeiro dia, a infraestrutura definida inicialmente foi:
 
-**Servidor Linux Firewall**
-- Debian Linux
-- duas placas de rede
-- controle de acesso da rede
-- comunicação WAN/LAN
+**2.1 Equipamentos**
 
-**Servidor Linux Aplicação**
-- Debian Linux
-- Apache Tomcat
-- MySQL
-- hospedagem do sistema AutoLock
-
-**Windows Server 2025**
-- gerenciamento de serviços Windows
-- suporte à infraestrutura corporativa
-
-**Clientes da Rede**
-- dois notebooks com Windows 10
-- acesso ao sistema AutoLock
-
-**Rede Wireless**
-- roteador D-Link Dual Band
-- funcionamento como Access Point
+| Equipamento | Quantidade | Finalidade |
+|--------|------------|------------|
+| PC Debian Linux Firewall | 1 | Firewall / Gateway |
+| PC Debian Linux Aplicação | 1 | MySQL + Tomcat |
+| PC Windows Server 2025 | 1 | Serviços Windows |
+| Notebook Windows 10 | 2 | Demonstração / cliente |
+| Monitores | 2 | Exibição do software AutoLock |
+| Roteador D-Link Dual Band | 1 | Access Point |
+| Cabos de rede | 6 | Conectividade física |
 
 ---
 
-**Considerações do Primeiro Dia**
+**2.2 Estrutura lógica planejada**
 
-O primeiro dia do projeto foi focado principalmente na separação, testes e organização dos equipamentos necessários para a infraestrutura.
+A arquitetura definida até o momento:
 
-Devido à dificuldade em encontrar máquinas funcionais e ao tempo reduzido disponível no laboratório, poucas instalações foram concluídas neste primeiro momento.
+- **Linux Firewall**
+  - 2 interfaces de rede
+  - conexão WAN
+  - gateway da rede
 
-Mesmo assim, foi possível:
+- **Servidor Linux Debian**
+  - 1 interface de rede
+  - hospedagem Tomcat
+  - hospedagem MySQL
 
-- organizar os equipamentos
-- identificar os dispositivos
-- configurar o roteador
-- instalar o Debian Linux em um servidor
-- preparar o pen-drive bootável do Windows Server 2025
+- **Windows Server 2025**
+  - serviços Windows corporativos
 
-Essas etapas prepararam o ambiente para o avanço das configurações nos próximos dias do projeto.
+- **Roteador D-Link**
+  - funcionamento como Access Point
+
+- **Notebooks**
+  - demonstração do AutoLock
+
+---
+
+# 3. Conclusão do Dia 1
+
+O primeiro dia foi dedicado majoritariamente à preparação da infraestrutura física.
+
+Apesar das dificuldades com equipamentos indisponíveis ou defeituosos, foi possível:
+
+- selecionar notebooks funcionais  
+- preparar pendrive bootável com Windows Server 2025  
+- selecionar servidor Linux Firewall  
+- instalar Debian no servidor Linux de aplicação  
+- configurar roteador inicial  
+- etiquetar os equipamentos  
+- definir inventário inicial da infraestrutura  
+
+Embora poucas configurações técnicas tenham sido executadas, esta etapa foi essencial para garantir a continuidade do projeto nos próximos dias.
 
 ---
