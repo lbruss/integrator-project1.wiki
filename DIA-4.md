@@ -1,4 +1,4 @@
-# DIA 4 - Data:20/05/2026
+# DIA 4 - Data: 20/05/2026
 
 # 8. Atividades realizadas — Dia 4
 
