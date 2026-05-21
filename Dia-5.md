@@ -175,9 +175,9 @@ Resultados obtidos:
 
 Pendências:
 
--correção do problema de DNS;
--restauração do acesso completo à internet;
--validação da comunicação externa da infraestrutura.
+- correção do problema de DNS;
+- restauração do acesso completo à internet;
+- validação da comunicação externa da infraestrutura.
 
 Apesar da falha de conectividade externa, a estrutura interna do ambiente Microsoft foi configurada com sucesso.
 
