@@ -164,7 +164,7 @@ Esse material fortalece a apresentação do projeto ao aproximar a infraestrutur
 
 ---
 
-**Aqui é recomendado colocar a imagem21 (planta da empresa Synccode).**
+**(planta da empresa Synccode).**
 
 ---
 
