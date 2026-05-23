@@ -45,10 +45,6 @@ Essa abordagem permitiu continuidade do projeto enquanto o firewall permanecia p
 
 ---
 
-**Aqui é recomendado colocar a imagem8 (infraestrutura temporária conectada ao roteador).**
-
----
-
 **6.4 Instalação do Windows Server 2025**
 
 Foi iniciada e concluída com sucesso a instalação do sistema operacional **Windows Server 2025** no servidor destinado à infraestrutura Microsoft.
@@ -196,7 +192,7 @@ funcionamento do DNS;
 
 **6.11 Servidor Linux de aplicação**
 
-No servidor Linux destinado à aplicação AutoLock, foram instalados:
+No servidor Linux destinado à aplicação AutoLoc, foram instalados:
 
 - Apache Tomcat
 
