@@ -1,10 +1,10 @@
-# Infraestrutura AutoLock
+# Infraestrutura AutoLoc
 
 ## Documentação Técnica Parcial Consolidada (Dia 1 ao Dia 6)
 
 - **Empresa prestadora de serviços:** ConnectStar
 - **Empresa cliente:** Synccode
-- **Projeto atendido:** AutoLock
+- **Projeto atendido:** AutoLoc
 - **Status:** Projeto em andamento *(documentação parcial consolidada)*
 
 ---
@@ -14,7 +14,7 @@
 1. Introdução
 2. Sobre a ConnectStar
 3. Sobre a empresa cliente Synccode
-4. Sobre o sistema AutoLock
+4. Sobre o sistema AutoLoc
 5. Objetivo do projeto
 6. Escopo da infraestrutura
 7. Equipe técnica e responsabilidades
@@ -30,7 +30,7 @@
 
 # 1. Introdução
 
-Este documento apresenta a documentação técnica parcial consolidada do Projeto desenvolvido pela **ConnectStar**, responsável pelo planejamento, implementação e documentação da infraestrutura tecnológica necessária para suportar o funcionamento do sistema **AutoLock**, pertencente à empresa cliente **Synccode**.
+Este documento apresenta a documentação técnica parcial consolidada do Projeto desenvolvido pela **ConnectStar**, responsável pelo planejamento, implementação e documentação da infraestrutura tecnológica necessária para suportar o funcionamento do sistema **AutoLoc**, pertencente à empresa cliente **Synccode**.
 
 **ConnectStar** atua como empresa especializada em:
 
@@ -42,7 +42,7 @@ Este documento apresenta a documentação técnica parcial consolidada do Projet
 * suporte técnico;
 * manutenção de computadores e redes locais.
 
-Dentro desse contexto, a empresa cliente **Synccode**, responsável pelo desenvolvimento do software **AutoLock**, contratou a ConnectStar para implementar toda a infraestrutura necessária para sustentação da aplicação.
+Dentro desse contexto, a empresa cliente **Synccode**, responsável pelo desenvolvimento do software **AutoLoc**, contratou a ConnectStar para implementar toda a infraestrutura necessária para sustentação da aplicação.
 
 A proposta do projeto envolve a implantação de um ambiente corporativo completo contendo:
 
@@ -83,15 +83,15 @@ A **ConnectStar** representa uma organização especializada em serviços de tec
 
 A **Synccode** representa a empresa cliente atendida pela ConnectStar.
 
-Essa empresa corresponde ao grupo parceiro de outro Projeto Integrador, responsável pelo desenvolvimento do software AutoLock.
+Essa empresa corresponde ao grupo parceiro de outro Projeto Integrador, responsável pelo desenvolvimento do software AutoLoc.
 
 No cenário, a Synccode atua como empresa de desenvolvimento de software e terceiriza a implementação da infraestrutura tecnológica necessária para seu sistema.
 
 ---
 
-# 4. Sobre o sistema AutoLock
+# 4. Sobre o sistema AutoLoc
 
-O **AutoLock** é uma plataforma digital desenvolvida para facilitar a localização de serviços automotivos.
+O **AutoLoc** é uma plataforma digital desenvolvida para facilitar a localização de serviços automotivos.
 
 Objetivo da aplicação:
 
@@ -131,7 +131,7 @@ Características técnicas da aplicação:
 
 # 5. Objetivo do projeto
 
-O objetivo deste projeto é projetar, implementar e documentar a infraestrutura necessária para suportar o funcionamento do sistema AutoLock dentro de um ambiente corporativo simulado.
+O objetivo deste projeto é projetar, implementar e documentar a infraestrutura necessária para suportar o funcionamento do sistema AutoLoc dentro de um ambiente corporativo simulado.
 
 Objetivos específicos:
 
@@ -452,8 +452,6 @@ Sistema:
 
 - Windows Server 2025
 
-**Aqui é recomendado colocar a imagem6.**
-
 ---
 
 ## Linux Firewall
@@ -736,7 +734,7 @@ Distribuição da rede:
 Foi criada uma Unidade Organizacional (OU):
 
 ```
-AutoLock
+AutoLoc
 ````
 
 Objetivo:
@@ -1032,7 +1030,7 @@ Ainda pendente:
 * validação de estabilidade da internet;
 * testes completos da infraestrutura;
 * integração final do ambiente;
-* testes da aplicação AutoLock;
+* testes da aplicação AutoLoc;
 * testes de banco de dados;
 * testes do servidor Tomcat;
 * validação final do ambiente.
