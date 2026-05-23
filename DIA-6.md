@@ -164,7 +164,7 @@ Esse material fortalece a apresentação do projeto ao aproximar a infraestrutur
 
 ---
 
-**(planta da empresa Synccode).**
+<img width="1431" height="787" alt="synccode" src="https://github.com/user-attachments/assets/ef5d830d-d1fb-4e48-b265-9bcddc8d0748" />
 
 ---
 
