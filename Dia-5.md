@@ -67,7 +67,7 @@ No Windows Server foi iniciada a organização lógica do domínio corporativo.
 
 Foi criada uma **Unidade Organizacional (OU)** com o nome:
 
-`AutoLock`
+`AutoLoc`
 
 Objetivo da OU:
 
@@ -167,7 +167,7 @@ Resultados obtidos:
 
 - infraestrutura reorganizada
 - IP administrativo do Access Point documentado
-- Unidade Organizacional AutoLock criada
+- Unidade Organizacional AutoLoc criada
 - usuários corporativos criados
 - notebooks integrados ao domínio auto.tec
 - autenticação com Active Directory funcionando
