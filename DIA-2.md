@@ -22,7 +22,7 @@ O segundo dia do projeto foi dedicado à continuidade da preparação da infraes
 
 O dia foi iniciado com a reorganização e separação dos equipamentos necessários para continuidade do projeto.
 
-Os dispositivos foram preparados conforme a função de cada equipamento dentro da infraestrutura da empresa Synccode para suporte ao sistema AutoLock.
+Os dispositivos foram preparados conforme a função de cada equipamento dentro da infraestrutura da empresa Synccode para suporte ao sistema AutoLoc.
 
 ---
 
