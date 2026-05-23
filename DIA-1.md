@@ -4,7 +4,7 @@
 
 **1.1 Objetivo do dia**
 
-O objetivo do primeiro dia foi iniciar a separação, identificação e preparação dos equipamentos físicos (hardware) que seriam utilizados na infraestrutura do projeto AutoLock.
+O objetivo do primeiro dia foi iniciar a separação, identificação e preparação dos equipamentos físicos (hardware) que seriam utilizados na infraestrutura do projeto AutoLoc.
 
 Como se trata de um ambiente montado com equipamentos disponíveis em laboratório, parte significativa do tempo foi destinada à seleção de máquinas funcionais e preparação inicial dos dispositivos.
 
