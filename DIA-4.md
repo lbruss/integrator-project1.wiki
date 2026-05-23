@@ -158,7 +158,7 @@ Softwares instalados:
 
 Esse servidor será responsável por:
 
-- hospedagem da aplicação backend AutoLock;
+- hospedagem da aplicação backend AutoLoc;
 - execução Java;
 - integração com banco de dados;
 - suporte à API da aplicação.
