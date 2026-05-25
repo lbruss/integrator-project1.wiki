@@ -1,6 +1,6 @@
 # DIA 7 - Data: 25/05/2026
 
-# 12.7
+# 14
 
 **Objetivo do dia**
 
