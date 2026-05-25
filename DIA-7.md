@@ -169,7 +169,7 @@ Status:
 
 ---
 
-**Encerramento do dia**
+15. Conclusão do Dia 7
 
 Ao final do dia:
 
