@@ -1,6 +1,6 @@
 # DIA 7 - Data: 25/05/2026
 
-# 14 - Atividades Realizadas
+# 14. Atividades realizadas
 
 **Objetivo do dia**
 
