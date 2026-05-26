@@ -1,6 +1,6 @@
 # DIA 8 - Data: 26/05/2026
 
-**16. Objetivo do dia**
+# 16. Objetivo do dia
 
 O oitavo dia do projeto foi dedicado à continuidade da preparação da infraestrutura final, com foco na finalização dos materiais da apresentação técnica, implementação dos serviços web no Windows Server, tentativa de implantação do monitoramento da infraestrutura Linux e investigação da instabilidade de conectividade da rede.
 
