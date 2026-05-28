@@ -1,6 +1,6 @@
 # DIA 10 - Data 28/05/2026
 
-# Objetivo do dia
+# 18. Objetivo do dia
 
 O décimo dia do projeto foi focado na continuidade da integração do servidor Linux de aplicação com ferramentas administrativas e de monitoramento, além da evolução da estrutura corporativa do Windows Server.
 
