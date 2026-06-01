@@ -64,8 +64,7 @@ Objetivos:
 - representar visualmente a arquitetura implementada.
 
 ---
-
-**(diagrama final do Cisco Packet Tracer).**
+<img width="699" height="539" alt="topologia" src="https://github.com/user-attachments/assets/98d300dd-9875-4df0-a5ae-596e5423e412" />
 
 ---
 
