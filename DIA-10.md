@@ -29,10 +29,6 @@ Objetivos:
 
 ---
 
-**Aqui é recomendado colocar a imagem35 (infraestrutura organizada no início do dia).**
-
----
-
 **Linux Aplicação — MySQL Workbench**
 
 Foi realizada a configuração do MySQL Workbench para comunicação com o servidor Linux Debian de aplicação.
