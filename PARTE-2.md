@@ -2,7 +2,7 @@
 
 ## Dia 1 — 15/05/2026
 
-### Início do Projeto
+**Início do Projeto**
 
 O primeiro dia foi dedicado à busca e preparação dos equipamentos que seriam utilizados durante o desenvolvimento da infraestrutura.
 
@@ -12,7 +12,7 @@ Como os equipamentos foram encontrados apenas no final do período, poucas confi
 
 ---
 
-### Preparação do Windows Server
+**Preparação do Windows Server**
 
 Foi localizado o computador destinado ao Windows Server.
 
@@ -23,7 +23,7 @@ Como ainda não existia mídia de instalação disponível, foi criado um pendri
 
 ---
 
-### Linux Firewall
+**Linux Firewall**
 
 Também foi identificado o equipamento que seria utilizado como Linux Firewall.
 
@@ -33,13 +33,13 @@ Devido ao tempo disponível, o Debian ainda não foi instalado nesse dia.
 
 ---
 
-### Linux Aplicação
+**Linux Aplicação**
 
 Foi realizada apenas a instalação inicial do Debian Linux no servidor destinado ao MySQL e Apache Tomcat.
 
 ---
 
-### Organização Física
+**Organização Física**
 
 Todos os equipamentos receberam identificação através de etiquetas.
 
@@ -56,7 +56,7 @@ Essa prática facilitou a organização da infraestrutura durante o restante do 
 
 ## Dia 2 — 18/05/2026
 
-### Preparação dos Notebooks
+**Preparação dos Notebooks**
 
 Os notebooks receberam os softwares necessários para o projeto.
 
@@ -73,7 +73,7 @@ Durante o processo, um notebook apresentou defeito e precisou ser substituído.
 
 ---
 
-### Windows Server
+**Windows Server**
 
 O pendrive criado anteriormente apresentou problemas.
 
@@ -84,7 +84,7 @@ Foi necessário criar uma nova mídia de instalação utilizando:
 
 ---
 
-### Linux Firewall
+**Linux Firewall**
 
 Foi identificada falha relacionada ao DNSMasq.
 
@@ -99,7 +99,7 @@ Após a reinstalação foram configurados:
 
 Endereço configurado:
 
-```text
+```
 192.168.0.1
 ```
 
@@ -107,7 +107,7 @@ Ao final do dia o servidor já conseguia transmitir acesso à internet.
 
 ---
 
-### Linux Aplicação
+**Linux Aplicação**
 
 Foi identificado que versões incorretas dos softwares haviam sido instaladas.
 
@@ -117,7 +117,7 @@ Por esse motivo ficou definido que o ambiente seria reinstalado posteriormente.
 
 ## Dia 3 — 19/05/2026
 
-### Problemas Iniciais
+**Problemas Iniciais**
 
 No início do dia houve dificuldade na conectividade do firewall devido a problemas no roteador.
 
@@ -125,7 +125,7 @@ Foi realizado um reset no equipamento para continuidade dos trabalhos.
 
 ---
 
-### Instalação do Windows Server
+**Instalação do Windows Server**
 
 Foi concluída a instalação do Windows Server 2025.
 
@@ -137,11 +137,11 @@ Serviços instalados:
 
 ---
 
-### Configuração da Rede
+**Configuração da Rede**
 
 IP do servidor:
 
-```text
+```
 192.168.0.10
 ```
 
@@ -156,31 +156,31 @@ Configuração DHCP:
 
 ---
 
-### Domínio
+**Domínio**
 
 Foi criado o domínio:
 
-```text
+```
 auto.tec
 ```
 
 ---
 
-### Testes
+**Testes**
 
 Foi realizado teste de resolução de nomes utilizando:
 
-```bash
+```
 ping auto.tec
 ```
 
 Resultado:
 
-✅ Funcionando corretamente.
+- Funcionando corretamente.
 
 ---
 
-### Linux Aplicação
+**Linux Aplicação**
 
 Foram instalados:
 
@@ -193,19 +193,19 @@ O MySQL ainda permaneceu pendente.
 
 ## Dia 4 — 20/05/2026
 
-### Organização da Infraestrutura
+**Organização da Infraestrutura**
 
 Foi realizada a reorganização dos equipamentos e adicionado um switch para centralização da rede.
 
 ---
 
-### Troca do Roteador
+**Troca do Roteador**
 
 O roteador utilizado inicialmente apresentou falhas.
 
 Foi substituído por:
 
-```text
+```
 D-Link Wi-Fi Gigabit AC1300 MU-MIMO
 ```
 
@@ -213,7 +213,7 @@ Configurado como Access Point.
 
 ---
 
-### Linux Firewall
+**Linux Firewall**
 
 Foram configurados:
 
@@ -230,7 +230,7 @@ Sintoma:
 
 ---
 
-### Linux Aplicação
+**Linux Aplicação**
 
 Instalações concluídas:
 
@@ -242,7 +242,7 @@ Instalações concluídas:
 
 ---
 
-### Problemas Encontrados
+**Problemas Encontrados**
 
 * Internet instável;
 * Wi-Fi não conectava corretamente;
@@ -252,17 +252,17 @@ Instalações concluídas:
 
 ## Dia 5 — 21/05/2026
 
-### Active Directory
+**Active Directory**
 
 Foi criada a Unidade Organizacional:
 
-```text
+```
 AutoLock
 ```
 
 ---
 
-### Usuários
+**Usuários**
 
 Foram criados os usuários:
 
@@ -271,11 +271,11 @@ Foram criados os usuários:
 
 ---
 
-### Integração ao Domínio
+**Integração ao Domínio**
 
 Os dois notebooks foram adicionados ao domínio:
 
-```text
+```
 auto.tec
 ```
 
@@ -286,21 +286,21 @@ Testes realizados:
 
 Resultado:
 
-✅ Login funcional.
+- Login funcional.
 
 ---
 
-### Access Point
+**Access Point**
 
 O endereço IP foi alterado para:
 
-```text
+```
 192.168.0.2
 ```
 
 ---
 
-### Problema de DNS
+**Problema de DNS**
 
 Durante os testes foi identificado que os dispositivos recebiam conectividade, porém não conseguiam navegar na internet.
 
@@ -314,13 +314,13 @@ A correção ficou pendente para o próximo dia.
 
 ## Dia 6 — 22/05/2026
 
-### Reinstalação do Firewall
+**Reinstalação do Firewall**
 
 Como os problemas persistiam, foi realizada nova reinstalação do Linux Firewall.
 
 ---
 
-### Planejamento de Monitoramento
+**Planejamento de Monitoramento**
 
 Foi definido o uso do Netdata para monitoramento dos servidores.
 
@@ -331,13 +331,13 @@ Servidores previstos:
 
 ---
 
-### Desenvolvimento da Planta
+**Desenvolvimento da Planta**
 
 Também foi iniciada a criação da planta física da empresa Synccode para utilização na apresentação.
 
 ---
 
-### Problema de Rede
+**Problema de Rede**
 
 Mesmo após as configurações, os dispositivos não conseguiam acessar a internet.
 
@@ -347,15 +347,15 @@ As interfaces de rede estavam sendo utilizadas em posições inadequadas.
 
 ---
 
-### Correção
+**Correção**
 
 Após nova configuração das placas de rede, NAT e DNSMasq:
 
-✅ Internet funcionando.
+- Internet funcionando.
 
 ---
 
-### Situação ao Final do Dia 6
+**Situação ao Final do Dia 6**
 
 Concluído:
 
