@@ -3,9 +3,13 @@
 **Projeto desenvolvido na disciplina de Projeto Integrador do Curso Técnico em Informática do SENAC.**
 
 **Empresa Prestadora de Serviços:** ConnectStar
+
 **Empresa Cliente:** Synccode
+
 **Sistema:** AutoLock
+
 **Líder do Projeto:** Bruss Loza
+
 **Período de Desenvolvimento:** 15/05/2026 a 03/06/2026
 
 ---
