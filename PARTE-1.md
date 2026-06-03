@@ -81,16 +81,16 @@ Por esse motivo foi necessária a criação de um ambiente corporativo capaz de 
 
 # 5. Equipe do Projeto
 
-| Integrante        | Cargo                                     |
-| ----------------- | ----------------------------------------- |
-| Bruss Loza        | Gerente de Infraestrutura / Líder Técnico |
-| Eduardo Mantovani | Administrador Windows Server              |
-| Enzo Becker       | Analista de Infraestrutura Windows        |
-| Ruan Anderson     | Analista de Segurança e Firewall          |
-| João Vitor        | Técnico de Redes e Firewall               |
-| Daniel Vieira     | Analista de Redes e Conectividade         |
-| Ezequiel Soares   | Técnico de Redes e Apresentador           |
-| Victor Gabriel    | Administrador Linux e Banco de Dados      |
+| Nome | Cargo |
+|---|---|
+| Bruss Loza | LIDER INFRAESTRUTURA |
+| Eduardo Mantovani | ADMINISTRADOR DE REDES |
+| Enzo Becker | ANALISTA DE INFRAESTRUTURA |
+| Ruan Anderson | ANALISTA DE SEGURANÇA |
+| João Vitor | TÉCNICO DE REDES |
+| Daniel Vieira | ANALISTA DE REDES E CONECTIVIDADE |
+| Ezequiel Soares | TÉCNICO DE REDES |
+| Victor Gabriel | ADMINISTRADOR DE REDES |
 
 ---
 
@@ -98,24 +98,24 @@ Por esse motivo foi necessária a criação de um ambiente corporativo capaz de 
 
 Durante o desenvolvimento do projeto foram utilizados os seguintes equipamentos:
 
-## Servidores
+**Servidores**
 
 * 1 Servidor Linux Firewall
 * 1 Servidor Linux Aplicação (MySQL e Tomcat)
 * 1 Windows Server 2025
 
-## Rede
+**Rede**
 
 * 1 Switch
 * 1 Access Point D-Link DIR-819
 * Cabos de rede
 
-## Estações
+**Estações**
 
 * 2 Notebooks
 * 2 Monitores
 
-## Equipamentos auxiliares
+**Equipamentos auxiliares**
 
 * 1 Smartphone utilizado para testes de conectividade wireless
 
@@ -127,17 +127,7 @@ A infraestrutura foi desenvolvida utilizando arquitetura centralizada.
 
 Fluxo da rede:
 
-```text
-Internet
-   │
-Linux Firewall
-   │
- Switch
- ├── Windows Server
- ├── Linux MySQL/Tomcat
- ├── Access Point
- └── Notebooks
-```
+<img width="699" height="539" alt="topologia" src="https://github.com/user-attachments/assets/dd15dbf9-fbf0-47a8-aabf-5ab7294d7601" />
 
 O Linux Firewall atua como gateway principal da rede.
 
@@ -151,12 +141,6 @@ O Access Point fornece conectividade wireless para dispositivos móveis e estaç
 
 ---
 
-### Imagem da Topologia
-
-**Inserir aqui a imagem do diagrama da infraestrutura.**
-
----
-
 # 8. Plano de Endereçamento IP
 
 ## Endereços Fixos
@@ -166,7 +150,7 @@ O Access Point fornece conectividade wireless para dispositivos móveis e estaç
 | Linux Firewall     | 192.168.0.1   |
 | Access Point       | 192.168.0.2   |
 | Windows Server     | 192.168.0.10  |
-| Linux MySQL/Tomcat | 192.168.0.102 |
+| Linux MySQL/Tomcat | 192.168.0.110 |
 
 ---
 
@@ -174,7 +158,7 @@ O Access Point fornece conectividade wireless para dispositivos móveis e estaç
 
 Faixa de distribuição de endereços:
 
-```text
+```
 192.168.0.50 até 192.168.0.200
 ```
 
@@ -184,7 +168,7 @@ Faixa de distribuição de endereços:
 
 Domínio corporativo utilizado:
 
-```text
+```
 infra.tec
 ```
 
@@ -235,15 +219,15 @@ Também foram criados:
 * pastas compartilhadas;
 * domínio corporativo.
 
-### Websites
+**Websites**
 
 Foram desenvolvidos dois websites:
 
-#### Site Institucional ConnectStar
+**Site Institucional ConnectStar**
 
 Site institucional da empresa.
 
-#### Portal Abrir Chamado
+**Portal Abrir Chamado**
 
 Portal de suporte técnico exibindo mensagem de "Em construção".
 
