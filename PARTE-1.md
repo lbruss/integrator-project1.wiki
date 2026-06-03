@@ -233,7 +233,7 @@ Portal de suporte técnico exibindo mensagem de "Em construção".
 
 ---
 
-## Linux Aplicação
+**Linux Aplicação**
 
 O servidor Linux de aplicação foi preparado para suportar o sistema AutoLock.
 
