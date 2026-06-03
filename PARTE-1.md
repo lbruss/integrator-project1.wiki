@@ -143,7 +143,7 @@ O Access Point fornece conectividade wireless para dispositivos móveis e estaç
 
 # 8. Plano de Endereçamento IP
 
-## Endereços Fixos
+**Endereços Fixos**
 
 | Equipamento        | Endereço IP   |
 | ------------------ | ------------- |
@@ -154,7 +154,7 @@ O Access Point fornece conectividade wireless para dispositivos móveis e estaç
 
 ---
 
-## DHCP
+**DHCP**
 
 Faixa de distribuição de endereços:
 
@@ -164,7 +164,7 @@ Faixa de distribuição de endereços:
 
 ---
 
-## Domínio
+**Domínio**
 
 Domínio corporativo utilizado:
 
@@ -176,7 +176,7 @@ infra.tec
 
 # 9. Serviços Implementados
 
-## Linux Firewall
+**Linux Firewall**
 
 O servidor Linux Firewall foi responsável pelo controle e segurança da rede.
 
@@ -199,7 +199,7 @@ Funções:
 
 ---
 
-## Windows Server
+**Windows Server**
 
 O Windows Server foi responsável pelos serviços corporativos da infraestrutura.
 
@@ -250,7 +250,7 @@ Ferramentas auxiliares:
 
 ---
 
-## Monitoramento
+**Monitoramento**
 
 Foi utilizado o Netdata para monitoramento dos servidores Linux.
 
