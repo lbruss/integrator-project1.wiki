@@ -479,7 +479,7 @@ Serviços validados:
 
 ---
 
-**Encerramento*
+**Encerramento**
 
 Ao final dos testes:
 
@@ -509,7 +509,7 @@ A planta contém:
 * rack de equipamentos;
 * estações de trabalho.
 
-**Inserir imagem da planta da empresa Synccode.**
+<img width="1431" height="787" alt="synccode" src="https://github.com/user-attachments/assets/f061517f-9429-439d-a76b-c58414d1f65c" />
 
 ---
 
