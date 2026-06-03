@@ -42,7 +42,7 @@ Seus serviços incluem:
 * segurança de rede;
 * monitoramento de ambientes computacionais.
 
-Dentro deste Projeto Integrador, a ConnectStar foi responsável por projetar, implementar e documentar toda a infraestrutura necessária para suportar o ambiente corporativo da empresa cliente.
+A ConnectStar foi responsável por projetar, implementar e documentar toda a infraestrutura necessária para suportar o ambiente corporativo da empresa cliente.
 
 ---
 
