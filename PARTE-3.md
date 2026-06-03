@@ -1,8 +1,6 @@
-# 10. Desenvolvimento do Projeto (Continuação)
-
 ## Dia 7 — 25/05/2026
 
-### Organização da Infraestrutura
+**Organização da Infraestrutura**
 
 As atividades começaram com a montagem e organização dos equipamentos da infraestrutura.
 
@@ -10,7 +8,7 @@ Durante os primeiros testes do dia, a internet voltou a apresentar instabilidade
 
 ---
 
-### Windows Server
+**Windows Server**
 
 Foi realizada a organização administrativa do ambiente.
 
@@ -28,7 +26,7 @@ Objetivos:
 
 ---
 
-### Linux Firewall
+**Linux Firewall**
 
 Foram implementadas regras de bloqueio de sites.
 
@@ -40,11 +38,11 @@ Objetivos:
 
 Resultado:
 
-✅ bloqueio de sites funcionando.
+- bloqueio de sites funcionando.
 
 ---
 
-### Linux Aplicação
+**Linux Aplicação**
 
 Foi iniciada a instalação do Netdata.
 
@@ -52,7 +50,7 @@ Entretanto, devido à instabilidade da rede, a instalação não pôde ser concl
 
 ---
 
-### Documentação e Apresentação
+**Documentação e Apresentação**
 
 Foi iniciado o desenvolvimento do diagrama da infraestrutura utilizando Cisco Packet Tracer.
 
@@ -62,7 +60,7 @@ Também foram realizados ajustes nos slides da apresentação.
 
 ## Dia 8 — 26/05/2026
 
-### Finalização do Diagrama
+**Finalização do Diagrama**
 
 Foi concluído o diagrama lógico da infraestrutura no Cisco Packet Tracer.
 
@@ -74,11 +72,11 @@ Objetivos:
 
 ---
 
-### Websites no Windows Server
+**Websites no Windows Server**
 
 Foi configurado o IIS e desenvolvidos dois websites.
 
-#### Site Institucional ConnectStar
+**Site Institucional ConnectStar**
 
 Objetivo:
 
@@ -86,27 +84,27 @@ Objetivo:
 
 Resultado:
 
-✅ publicado com sucesso.
+- publicado com sucesso.
 
 ---
 
-#### Portal Abrir Chamado
+**Portal Abrir Chamado**
 
 Foi criado um portal de suporte técnico.
 
 O portal exibia a mensagem:
 
-```text
+```
 Em construção
 ```
 
 Resultado:
 
-✅ publicado com sucesso.
+- publicado com sucesso.
 
 ---
 
-### Linux Aplicação
+**Linux Aplicação**
 
 Foi iniciada nova tentativa de instalação do Netdata.
 
@@ -114,13 +112,13 @@ Entretanto, problemas de conectividade ainda impediam sua conclusão.
 
 ---
 
-### Diagnóstico da Rede
+**Diagnóstico da Rede**
 
 Após diversos testes, surgiu a suspeita de falha em uma interface de rede.
 
 Hardware identificado:
 
-```text
+```
 Realtek RTL8169
 ```
 
@@ -130,7 +128,7 @@ A hipótese levantada era que a instabilidade poderia estar relacionada à placa
 
 ## Dia 9 — 27/05/2026
 
-### Investigação da Instabilidade
+**Investigação da Instabilidade**
 
 Após novos testes foi levantada uma segunda hipótese:
 
@@ -138,11 +136,11 @@ o problema poderia estar sendo causado pelo roteador.
 
 ---
 
-### Substituição do Equipamento
+**Substituição do Equipamento**
 
 Foi utilizado um novo equipamento:
 
-```text
+```
 D-Link DIR-819 Dual Band
 ```
 
@@ -150,17 +148,17 @@ Ao remover o roteador anterior, a internet voltou a funcionar normalmente.
 
 Conclusão:
 
-✅ o problema estava relacionado ao roteador anterior.
+- o problema estava relacionado ao roteador anterior.
 
 ---
 
-### Reconfiguração do Access Point
+**Reconfiguração do Access Point**
 
 O novo equipamento foi configurado como Access Point.
 
 Resultado:
 
-✅ conectividade funcionando.
+- conectividade funcionando.
 
 Observação:
 
@@ -168,7 +166,7 @@ Alguns aplicativos ainda apresentavam dificuldades no envio de mensagens, apesar
 
 ---
 
-### Windows Server
+**Windows Server**
 
 Foi iniciada a criação das pastas dos usuários do domínio.
 
@@ -180,19 +178,19 @@ Objetivos:
 
 ---
 
-### Linux Aplicação
+**Linux Aplicação**
 
 Foi concluída a instalação do Netdata.
 
 Resultado:
 
-✅ monitoramento funcional.
+- monitoramento funcional.
 
 ---
 
 ## Dia 10 — 28/05/2026
 
-### Linux Aplicação
+**Linux Aplicação**
 
 Foi realizada a configuração do MySQL Workbench.
 
@@ -203,11 +201,11 @@ Objetivos:
 
 Resultado:
 
-✅ funcionando corretamente.
+- funcionando corretamente.
 
 ---
 
-### Netdata
+**Netdata**
 
 O servidor Linux de aplicação passou a contar com:
 
@@ -219,7 +217,7 @@ O servidor Linux de aplicação passou a contar com:
 
 ---
 
-### Linux Firewall
+**Linux Firewall**
 
 Foi iniciada a instalação do Netdata.
 
@@ -227,7 +225,7 @@ Entretanto, erros impediram a conclusão da configuração.
 
 ---
 
-### Windows Server
+**Windows Server**
 
 Foram implementados:
 
@@ -243,19 +241,19 @@ Objetivos:
 
 Resultado:
 
-✅ funcionando corretamente.
+- funcionando corretamente.
 
 ---
 
 ## Dia 11 — 01/06/2026
 
-### Organização dos Equipamentos
+**Organização dos Equipamentos**
 
 Foi realizada nova organização da infraestrutura.
 
 ---
 
-### Formatação dos Notebooks
+**Formatação dos Notebooks**
 
 Os notebooks foram formatados.
 
@@ -265,21 +263,21 @@ Motivo:
 
 Resultado:
 
-✅ notebooks formatados.
+- notebooks formatados.
 
 ---
 
-### Linux Firewall
+**Linux Firewall**
 
 Foi concluída a instalação do Netdata.
 
 Resultado:
 
-✅ monitoramento funcional.
+- monitoramento funcional.
 
 ---
 
-### Windows Server
+**Windows Server**
 
 Foi iniciada a instalação do MySQL Workbench.
 
@@ -287,7 +285,7 @@ Durante esse processo surgiu um problema crítico.
 
 ---
 
-### Problema de Autenticação
+**Problema de Autenticação**
 
 Após uma atualização do Windows Server:
 
@@ -297,7 +295,7 @@ Após uma atualização do Windows Server:
 
 Mensagem apresentada:
 
-```text
+```
 A senha está incorreta. Tente novamente.
 ```
 
@@ -307,13 +305,13 @@ Diversos testes foram realizados sem sucesso.
 
 Conclusão preliminar:
 
-⚠️ possível necessidade de reinstalação completa.
+- possível necessidade de reinstalação completa.
 
 ---
 
 ## Dia 12 — 02/06/2026
 
-### Reinstalação do Windows Server
+**Reinstalação do Windows Server**
 
 Foi confirmada a impossibilidade de recuperação do acesso administrativo.
 
@@ -324,15 +322,15 @@ Solução adotada:
 
 Resultado:
 
-✅ servidor restaurado.
+- servidor restaurado.
 
 ---
 
-### Novo Domínio
+**Novo Domínio**
 
 Durante a reinstalação foi definido um novo domínio:
 
-```text
+```
 infra.tec
 ```
 
@@ -340,7 +338,7 @@ O domínio anterior (**auto.tec**) foi descontinuado.
 
 ---
 
-### Reconfiguração dos Serviços
+**Reconfiguração dos Serviços**
 
 Foram reinstalados:
 
@@ -358,11 +356,11 @@ Também foram recriados:
 
 Resultado:
 
-✅ infraestrutura restaurada.
+- infraestrutura restaurada.
 
 ---
 
-### Websites
+**Websites**
 
 Foram recriados:
 
@@ -371,37 +369,37 @@ Foram recriados:
 
 Resultado:
 
-✅ funcionando normalmente.
+- funcionando normalmente.
 
 ---
 
-### Workbench
+**Workbench**
 
 Foi concluída a instalação do MySQL Workbench no Windows Server.
 
 Resultado:
 
-✅ funcionando.
+- funcionando.
 
 ---
 
 ## Dia 13 — 03/06/2026
 
-### Integração Final
+**Integração Final**
 
 Os notebooks foram adicionados novamente ao domínio:
 
-```text
+```
 infra.tec
 ```
 
 Resultado:
 
-✅ autenticação funcional.
+- autenticação funcional.
 
 ---
 
-### Instalação do PuTTY
+**Instalação do PuTTY**
 
 Foi realizada a instalação do PuTTY nos notebooks.
 
@@ -413,79 +411,79 @@ Objetivos:
 
 Resultado:
 
-✅ instalado com sucesso.
+- instalado com sucesso.
 
 ---
 
-### Validação Final
+**Validação Final**
 
 Foram realizados testes completos na infraestrutura.
 
 Serviços validados:
 
-#### Windows Server
+**Windows Server**
 
-✅ Active Directory
+- Active Directory
 
-✅ DNS
+- DNS
 
-✅ DHCP
+- DHCP
 
-✅ Compartilhamentos
+- Compartilhamentos
 
-✅ IIS
+- IIS
 
-✅ Domínio infra.tec
-
----
-
-#### Linux Firewall
-
-✅ NAT
-
-✅ DNSMasq
-
-✅ Firewall
-
-✅ Netdata
-
-✅ Internet
+- Domínio infra.tec
 
 ---
 
-#### Linux Aplicação
+**Linux Firewall**
 
-✅ Java
+- NAT
 
-✅ MySQL
+- DNSMasq
 
-✅ Apache Tomcat
+- Firewall
 
-✅ Netdata
+- Netdata
 
-✅ Workbench
-
----
-
-#### Rede
-
-✅ Switch
-
-✅ Access Point
-
-✅ Rede cabeada
-
-✅ Rede wireless
-
-✅ Comunicação entre dispositivos
+- Internet
 
 ---
 
-### Encerramento
+**Linux Aplicação**
+
+- Java
+
+- MySQL
+
+- Apache Tomcat
+
+- Netdata
+
+- Workbench
+
+---
+
+**Rede**
+
+- Switch
+
+- Access Point
+
+- Rede cabeada
+
+- Rede wireless
+
+- Comunicação entre dispositivos
+
+---
+
+**Encerramento*
 
 Ao final dos testes:
 
-```text
+```
 Projeto finalizado com sucesso.
 Todos os equipamentos funcionando corretamente.
 ```
@@ -538,55 +536,55 @@ Todos os problemas foram solucionados até a conclusão do projeto.
 
 Ao final do projeto foram entregues:
 
-✅ Linux Firewall funcional
+- Linux Firewall funcional
 
-✅ NAT configurado
+- NAT configurado
 
-✅ DNSMasq configurado
+- DNSMasq configurado
 
-✅ Firewall configurado
+- Firewall configurado
 
-✅ Bloqueio de sites
+- Bloqueio de sites
 
-✅ Netdata funcional
+- Netdata funcional
 
-✅ Windows Server funcional
+- Windows Server funcional
 
-✅ Active Directory
+- Active Directory
 
-✅ DNS
+- DNS
 
-✅ DHCP
+- DHCP
 
-✅ Compartilhamento de arquivos
+- Compartilhamento de arquivos
 
-✅ Scripts de logon
+- Scripts de logon
 
-✅ IIS
+- IIS
 
-✅ Site ConnectStar
+- Site ConnectStar
 
-✅ Portal Abrir Chamado
+- Portal Abrir Chamado
 
-✅ Linux Aplicação funcional
+- Linux Aplicação funcional
 
-✅ Java
+- Java
 
-✅ MySQL
+- MySQL
 
-✅ Apache Tomcat
+- Apache Tomcat
 
-✅ MySQL Workbench
+- MySQL Workbench
 
-✅ Access Point funcional
+- Access Point funcional
 
-✅ Rede cabeada
+- Rede cabeada
 
-✅ Rede wireless
+- Rede wireless
 
-✅ Comunicação entre dispositivos
+- Comunicação entre dispositivos
 
-✅ Domínio infra.tec
+- Domínio infra.tec
 
 ---
 
