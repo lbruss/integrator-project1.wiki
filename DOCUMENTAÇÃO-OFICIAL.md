@@ -163,7 +163,7 @@ O Access Point fornece conectividade wireless para dispositivos móveis e estaç
 Faixa de distribuição de endereços:
 
 ```
-192.168.0.50 até 192.168.0.200
+192.168.0.100 até 192.168.0.200
 ```
 
 ---
