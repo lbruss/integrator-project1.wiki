@@ -1153,7 +1153,7 @@ A planta contém:
 * rack de equipamentos;
 * estações de trabalho.
 
-<img width="730" height="500" alt="synccode" src="https://github.com/user-attachments/assets/65aa236c-2482-4443-be61-128152163d71" />
+<img width="1000" height="500" alt="synccode" src="https://github.com/user-attachments/assets/65aa236c-2482-4443-be61-128152163d71" />
 
 ---
 
